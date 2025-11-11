@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Чат</title>
+    <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+    <div class="chat-container">
+        <div class="chat-header">
+            💬 Чат приложение
+        </div>
+        
+        <div class="chat-messages" id="chatMessages">
+            <!-- Сообщения будут добавляться здесь -->
+            <div class="message bot-message">
+                Привет! Я бот. Чем могу помочь?
+            </div>
+        </div>
+        
+        <div class="chat-input-container">
+            <input 
+                type="text" 
+                class="chat-input" 
+                id="messageInput" 
+                placeholder="Введите ваше сообщение..."
+            >
+            <button class="send-btn" id="sendBtn">
+                Отправить
+            </button>
+        </div>
+    </div>
+</body>
+<script src="js/script.js"></script>
+</html>
